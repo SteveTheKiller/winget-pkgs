@@ -10,6 +10,6 @@ ReleaseDate: 2026-12-09
 Installers:
 - Architecture: x64
   InstallerUrl: https://www.softperfect.com/download/files/netscan_setup.exe
-  InstallerSha256: 937E16F16DA354B36350A7485118E6A2A8EBFC87505B6E9099660F6372B0761D
+  InstallerSha256: 2A0E7C92D98651D4E8FD1B0F6FEA4BCE93D820BCAF03F3EC9732FEEC2BAA23D5
 ManifestType: installer
 ManifestVersion: 1.28.0
