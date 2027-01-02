@@ -29,19 +29,19 @@ FileExtensions:
 - xht
 - xhtml
 ProductCode: Zen Twilight
-ReleaseDate: 2026-12-28
+ReleaseDate: 2027-01-01
 InstallationMetadata:
   DefaultInstallLocation: '%ProgramFiles%\Zen Twilight'
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.installer.exe
-  InstallerSha256: 3D3A02C89C55CBA5762BA7181048B8E30B8B25A18C2AEC87785767D563519B8F
+  InstallerSha256: 962D0DFDB035B451760DCB0DE0E0A61A9977F9AD95DF84FDF0739B03BD96A121
   AppsAndFeaturesEntries:
   - DisplayName: Zen Twilight (x64 en-US)
     ProductCode: Zen Twilight
 - Architecture: arm64
   InstallerUrl: https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.installer-arm64.exe
-  InstallerSha256: AD575D6D60FDA1478A0D8A61A2A364FC2EBB3AC861E8F7CA9F41C79A8250E71F
+  InstallerSha256: 4700E070644626E37210ABA16EB5CE1FEF016678218F6FFA3BFBC81CF64E560F
   AppsAndFeaturesEntries:
   - DisplayName: Zen Twilight (AArch64 en-US)
     ProductCode: Zen Twilight
